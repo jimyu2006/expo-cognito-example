@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "sample-expo-app",
-    "slug": "sample-expo-app",
+    "name": "connect-fun",
+    "slug": "connect-fun",
+    "scheme": "connect-fun",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "sampleexpoapp",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
